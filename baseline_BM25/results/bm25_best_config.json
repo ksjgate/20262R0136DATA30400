@@ -1,0 +1,13 @@
+{
+  "stem": true,
+  "stopwords": true,
+  "fields": {
+    "title": 3.0,
+    "store": 3.0,
+    "features": 0.5,
+    "description": 0.5
+  },
+  "query": "log",
+  "k1": 4.0,
+  "b": 1.0
+}
