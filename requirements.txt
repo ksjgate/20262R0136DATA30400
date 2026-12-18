@@ -1,0 +1,14 @@
+# Python 3.13, one CUDA GPU with 16 GB (tested on an RTX 5070 Ti, CUDA 12.8)
+torch==2.11.0
+transformers==5.22.2
+tokenizers==0.23.3
+safetensors==0.8.0
+sentencepiece==0.2.3
+protobuf==7.37.0
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+PyStemmer==3.1.0
+gdown>=5.2
+# only for final_model/llm_augment.py (synthetic data generation; its outputs are included in the repository)
+openai==3.57.0

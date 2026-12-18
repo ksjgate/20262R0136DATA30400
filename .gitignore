@@ -1,0 +1,16 @@
+# competition data (not redistributed)
+/catalog.json
+/train_gold.json
+/test_queries.json
+/category_taxonomy.txt
+
+# generated files
+submission.csv
+**/outputs/
+**/runs/
+**/cache/
+**/results/*
+!baseline_BM25/results/bm25_best_config.json
+__pycache__/
+*.pyc
+checkpoint_zips/
