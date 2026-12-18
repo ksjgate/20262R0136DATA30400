@@ -1,0 +1,51 @@
+50 batches, 1 done, 49 to do; calls used 1/1000, allowed now 49
+val-0004 ok 89.4s in=7246 out=4740
+val-0001 ok 90.5s in=7175 out=4849
+val-0003 ok 90.6s in=7725 out=4632
+val-0002 partial 39/40 92.8s in=7543 out=5136
+val-0007 ok 87.2s in=7644 out=4249
+val-0008 ok 87.8s in=7189 out=4572
+val-0005 ok 94.3s in=6925 out=4687
+val-0006 ok 116.7s in=7252 out=5775
+val-0010 ok 81.8s in=7313 out=4469
+val-0011 partial 33/40 82.9s in=7154 out=4014
+val-0009 partial 34/40 94.9s in=7810 out=5104
+val-0012 ok 97.2s in=7275 out=5242
+val-0013 partial 35/40 76.3s in=7874 out=4182
+val-0015 partial 37/40 90.2s in=7603 out=4730
+val-0014 ok 96.4s in=7482 out=5067
+val-0016 partial 39/40 82.7s in=7475 out=4572
+val-0017 partial 38/40 79.8s in=7457 out=4271
+val-0019 ok 86.4s in=7706 out=4778
+val-0018 ok 93.6s in=7226 out=5142
+val-0020 ok 107.4s in=7425 out=5540
+val-0021 partial 31/40 80.4s in=7468 out=4224
+val-0023 partial 39/40 84.7s in=7278 out=4527
+val-0022 ok 102.5s in=7026 out=4846
+val-0024 partial 30/40 65.1s in=7726 out=3562
+val-0025 ok 86.4s in=8098 out=4805
+val-0026 partial 35/40 71.8s in=7411 out=3885
+val-0028 partial 34/40 69.3s in=7254 out=3904
+val-0027 ok 104.1s in=7254 out=5546
+val-0029 partial 38/40 95.9s in=7386 out=5081
+val-0030 ok 87.7s in=7221 out=4580
+val-0031 ok 86.3s in=7680 out=4580
+val-0032 ok 85.5s in=7413 out=4853
+val-0033 partial 32/40 70.4s in=7845 out=4018
+val-0034 ok 76.1s in=7171 out=4685
+val-0035 ok 86.1s in=7373 out=4762
+val-0036 partial 28/40 62.9s in=7508 out=3417
+val-0038 partial 26/40 58.8s in=7606 out=3090
+val-0037 ok 93.1s in=7790 out=4999
+val-0039 ok 80.2s in=7623 out=4405
+val-0040 ok 84.9s in=7974 out=4636
+val-0041 partial 39/40 87.0s in=7703 out=4691
+val-0042 ok 97.8s in=7196 out=5281
+val-0043 ok 86.2s in=7588 out=5072
+val-0044 ok 86.3s in=7722 out=4790
+val-0045 ok 88.6s in=7484 out=4995
+val-0046 ok 82.1s in=6934 out=4565
+val-0047 ok 95.2s in=7274 out=5077
+val-0048 ok 102.7s in=8106 out=5930
+val-0049 error 203.2s in=7405 out=11445
+done: 49 calls, 366016 input + 236002 output tokens, ~$0.197; calls used 50/1000

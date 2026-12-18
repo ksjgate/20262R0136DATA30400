@@ -1,0 +1,258 @@
+250 batches, 0 done, 250 to do; calls used 54/1000, allowed now 250
+nontrain-0001 ok 62.4s in=7320 out=4386
+nontrain-0003 ok 65.9s in=7160 out=4652
+nontrain-0002 ok 67.9s in=7527 out=4680
+nontrain-0000 ok 68.1s in=7640 out=4566
+nontrain-0005 ok 61.7s in=6945 out=4472
+nontrain-0007 partial 33/40 60.1s in=7546 out=4339
+nontrain-0004 ok 66.3s in=7092 out=4679
+nontrain-0006 ok 75.0s in=7264 out=5434
+nontrain-0009 ok 61.4s in=7826 out=4576
+nontrain-0010 ok 69.0s in=7897 out=4856
+nontrain-0008 partial 39/40 70.9s in=7263 out=5225
+nontrain-0011 ok 73.9s in=7346 out=5298
+nontrain-0014 partial 38/40 59.9s in=7833 out=4474
+nontrain-0012 ok 78.6s in=6859 out=5458
+nontrain-0015 ok 57.9s in=7611 out=4399
+nontrain-0013 ok 86.4s in=7534 out=6209
+nontrain-0016 ok 61.9s in=7434 out=4564
+nontrain-0017 ok 66.4s in=7608 out=4898
+nontrain-0019 partial 35/40 53.9s in=7732 out=4105
+nontrain-0018 ok 65.8s in=7547 out=4884
+nontrain-0020 ok 79.1s in=7665 out=5622
+nontrain-0021 ok 71.7s in=7826 out=5257
+nontrain-0022 ok 69.6s in=7629 out=4921
+nontrain-0023 ok 71.8s in=7845 out=5037
+nontrain-0026 ok 64.1s in=7388 out=4416
+nontrain-0027 ok 70.3s in=7796 out=4845
+nontrain-0025 ok 81.1s in=7668 out=5757
+nontrain-0024 ok 90.7s in=7298 out=6185
+nontrain-0029 ok 68.4s in=7308 out=4447
+nontrain-0030 ok 66.8s in=7164 out=4637
+nontrain-0028 ok 88.6s in=7359 out=5819
+nontrain-0031 partial 39/40 71.1s in=7532 out=4987
+nontrain-0033 ok 68.3s in=7314 out=4701
+nontrain-0032 partial 37/40 73.8s in=7595 out=5205
+nontrain-0035 partial 36/40 65.4s in=7671 out=4429
+nontrain-0034 ok 73.7s in=7467 out=4875
+nontrain-0038 ok 57.0s in=7220 out=4145
+nontrain-0037 ok 67.5s in=7513 out=4542
+nontrain-0036 ok 72.2s in=7527 out=4872
+nontrain-0039 ok 64.1s in=7504 out=4487
+nontrain-0040 ok 67.8s in=7377 out=4850
+nontrain-0042 ok 64.2s in=7779 out=4381
+nontrain-0043 ok 68.5s in=7426 out=4904
+nontrain-0041 ok 74.6s in=7235 out=4878
+nontrain-0044 ok 68.6s in=7384 out=4630
+nontrain-0046 ok 60.3s in=7156 out=4157
+nontrain-0045 ok 70.2s in=7203 out=4703
+nontrain-0047 ok 82.9s in=7379 out=5441
+nontrain-0050 ok 76.0s in=7935 out=4414
+nontrain-0048 ok 100.7s in=7785 out=5514
+nontrain-0049 ok 102.6s in=7988 out=4991
+nontrain-0051 ok 89.0s in=7154 out=4928
+nontrain-0052 ok 86.4s in=7511 out=4659
+nontrain-0054 partial 36/40 70.0s in=7792 out=4249
+nontrain-0053 ok 78.8s in=7566 out=4593
+nontrain-0055 ok 85.8s in=7477 out=4871
+nontrain-0057 ok 74.1s in=7327 out=4552
+nontrain-0056 ok 85.8s in=7585 out=4818
+nontrain-0058 ok 88.8s in=7411 out=5046
+nontrain-0059 ok 80.4s in=6843 out=4762
+nontrain-0061 partial 37/40 72.4s in=7740 out=4213
+nontrain-0060 ok 77.4s in=6948 out=3800
+nontrain-0063 ok 71.5s in=7748 out=4226
+nontrain-0062 ok 89.2s in=7787 out=5331
+nontrain-0064 partial 31/40 69.1s in=7341 out=4151
+nontrain-0065 partial 38/40 89.5s in=8273 out=5180
+nontrain-0067 ok 81.2s in=7802 out=4991
+nontrain-0066 ok 82.8s in=7565 out=4918
+nontrain-0068 partial 37/40 63.6s in=7127 out=4178
+nontrain-0069 ok 68.3s in=7428 out=4636
+nontrain-0071 ok 66.7s in=7489 out=4328
+nontrain-0070 ok 79.3s in=7283 out=5009
+nontrain-0072 partial 38/40 67.3s in=8156 out=4493
+nontrain-0073 ok 77.3s in=7706 out=4766
+nontrain-0074 ok 80.3s in=7548 out=4653
+nontrain-0075 ok 87.2s in=7817 out=5168
+nontrain-0076 ok 80.1s in=7513 out=4768
+nontrain-0077 ok 86.7s in=7984 out=5736
+nontrain-0078 ok 75.0s in=7647 out=4762
+nontrain-0079 ok 75.0s in=7639 out=4535
+nontrain-0080 ok 81.6s in=7496 out=5267
+nontrain-0082 partial 37/40 79.3s in=7305 out=4692
+nontrain-0081 partial 39/40 95.1s in=7556 out=5495
+nontrain-0083 ok 87.4s in=7444 out=4805
+nontrain-0084 ok 95.6s in=7931 out=5708
+nontrain-0085 ok 86.0s in=7406 out=5163
+nontrain-0086 ok 83.4s in=7346 out=5009
+nontrain-0088 partial 30/40 69.7s in=7302 out=4268
+nontrain-0087 ok 97.4s in=7401 out=5020
+nontrain-0089 ok 88.1s in=6905 out=5322
+nontrain-0090 ok 87.7s in=7021 out=5292
+nontrain-0091 ok 80.5s in=7439 out=4719
+nontrain-0092 ok 80.4s in=7310 out=4758
+nontrain-0094 ok 70.6s in=7593 out=4399
+nontrain-0093 ok 80.5s in=7375 out=4619
+nontrain-0096 partial 39/40 77.9s in=7353 out=4680
+nontrain-0095 ok 88.4s in=7157 out=5221
+nontrain-0098 ok 76.3s in=7467 out=4951
+nontrain-0097 ok 87.6s in=7363 out=4919
+nontrain-0100 ok 75.5s in=7782 out=4588
+nontrain-0099 ok 90.0s in=7282 out=5410
+nontrain-0101 ok 77.6s in=7287 out=4764
+nontrain-0102 ok 87.4s in=7644 out=5399
+nontrain-0103 ok 81.1s in=7459 out=4963
+nontrain-0104 ok 74.9s in=7937 out=4707
+nontrain-0105 ok 86.2s in=7966 out=4927
+nontrain-0106 ok 84.2s in=7543 out=4938
+nontrain-0107 ok 73.4s in=7824 out=4431
+nontrain-0108 ok 79.2s in=6996 out=4654
+nontrain-0109 ok 86.6s in=7496 out=5167
+nontrain-0111 ok 79.2s in=7756 out=4907
+nontrain-0110 ok 89.1s in=7710 out=5309
+nontrain-0112 ok 79.9s in=7810 out=4796
+nontrain-0113 ok 86.3s in=7799 out=5351
+nontrain-0114 ok 86.3s in=7624 out=5180
+nontrain-0115 ok 83.7s in=7875 out=5263
+nontrain-0116 ok 77.1s in=7334 out=4614
+nontrain-0118 ok 73.8s in=7412 out=4497
+nontrain-0117 ok 91.7s in=7789 out=5097
+nontrain-0119 ok 81.7s in=7813 out=4821
+nontrain-0120 ok 79.1s in=7509 out=4968
+nontrain-0121 ok 84.2s in=7567 out=5066
+nontrain-0124 ok 85.1s in=7074 out=5113
+nontrain-0122 ok 91.0s in=7731 out=5551
+nontrain-0123 ok 95.0s in=7626 out=5743
+nontrain-0126 ok 69.0s in=7399 out=4367
+nontrain-0125 ok 82.0s in=7348 out=4839
+nontrain-0127 ok 82.1s in=8277 out=5017
+nontrain-0128 partial 38/40 83.3s in=7464 out=4853
+nontrain-0130 partial 32/40 50.3s in=8248 out=3156
+nontrain-0129 ok 67.4s in=7929 out=4370
+nontrain-0131 ok 85.4s in=7395 out=5670
+nontrain-0132 ok 84.4s in=7078 out=4841
+nontrain-0133 ok 78.9s in=7195 out=4695
+nontrain-0134 ok 77.2s in=7556 out=4600
+nontrain-0135 ok 69.4s in=7606 out=4118
+nontrain-0136 ok 76.7s in=7296 out=4920
+nontrain-0137 ok 76.8s in=7629 out=5027
+nontrain-0138 ok 80.9s in=7429 out=4927
+nontrain-0139 ok 81.1s in=7506 out=4754
+nontrain-0140 partial 37/40 73.8s in=7317 out=4311
+nontrain-0141 ok 73.8s in=7499 out=4576
+nontrain-0142 ok 75.9s in=7134 out=4806
+nontrain-0144 ok 81.0s in=7705 out=4787
+nontrain-0143 ok 94.0s in=7637 out=5568
+nontrain-0145 ok 85.6s in=7530 out=4950
+nontrain-0146 ok 90.8s in=7050 out=5861
+nontrain-0148 ok 66.9s in=7675 out=4324
+nontrain-0147 ok 74.1s in=7574 out=4884
+nontrain-0149 ok 76.2s in=7293 out=4983
+nontrain-0151 partial 37/40 64.9s in=7867 out=4170
+nontrain-0150 ok 88.4s in=7016 out=5347
+nontrain-0152 ok 74.2s in=7531 out=4775
+nontrain-0153 ok 76.8s in=7732 out=4560
+nontrain-0154 ok 76.8s in=7598 out=4948
+nontrain-0155 ok 74.3s in=7641 out=4807
+nontrain-0156 ok 73.6s in=7590 out=4936
+nontrain-0157 ok 77.3s in=7787 out=5097
+nontrain-0158 ok 70.1s in=8345 out=4655
+nontrain-0159 ok 69.9s in=7696 out=4657
+nontrain-0160 ok 72.1s in=7832 out=4891
+nontrain-0161 ok 71.5s in=7759 out=4730
+nontrain-0162 ok 68.0s in=7939 out=4737
+nontrain-0163 ok 69.7s in=7941 out=4836
+nontrain-0164 ok 70.2s in=7619 out=4568
+nontrain-0165 partial 33/40 60.7s in=7560 out=4123
+nontrain-0166 ok 69.0s in=7421 out=4567
+nontrain-0167 ok 70.6s in=7900 out=4719
+nontrain-0168 partial 39/40 80.9s in=7505 out=4663
+nontrain-0172 partial 1/40 3.5s in=7139 out=138
+nontrain-0169 ok 75.6s in=7422 out=4915
+nontrain-0171 ok 71.2s in=7518 out=4652
+nontrain-0170 ok 78.4s in=7591 out=5280
+nontrain-0173 ok 60.0s in=7022 out=3962
+nontrain-0174 ok 66.4s in=7423 out=4506
+nontrain-0175 ok 77.2s in=6978 out=4520
+nontrain-0176 ok 83.4s in=7865 out=5290
+nontrain-0177 ok 84.7s in=7359 out=4783
+nontrain-0178 ok 74.9s in=7587 out=4801
+nontrain-0180 ok 67.3s in=7874 out=4425
+nontrain-0179 ok 78.7s in=7580 out=4798
+nontrain-0181 ok 89.4s in=7595 out=5592
+nontrain-0182 ok 74.8s in=7167 out=4724
+nontrain-0184 ok 77.7s in=7214 out=4566
+nontrain-0183 partial 38/40 81.5s in=7259 out=5261
+nontrain-0186 partial 35/40 66.6s in=7346 out=4188
+nontrain-0185 ok 74.9s in=7144 out=4526
+nontrain-0190 ok 38.5s in=7619 out=4527
+nontrain-0188 partial 39/40 81.0s in=7635 out=4810
+nontrain-0187 ok 85.4s in=7426 out=5128
+nontrain-0189 partial 39/40 67.0s in=7606 out=4625
+nontrain-0191 ok 69.2s in=7759 out=4419
+nontrain-0193 ok 71.5s in=7937 out=4885
+nontrain-0194 ok 72.2s in=7566 out=4941
+nontrain-0192 ok 77.4s in=7334 out=5325
+nontrain-0195 ok 80.2s in=7169 out=5032
+nontrain-0197 partial 36/40 61.9s in=7333 out=4173
+nontrain-0198 ok 67.3s in=7753 out=4292
+nontrain-0196 ok 75.3s in=7979 out=4942
+nontrain-0199 ok 72.3s in=7753 out=4674
+nontrain-0200 ok 68.0s in=7038 out=4492
+nontrain-0201 ok 77.2s in=7470 out=4949
+nontrain-0202 ok 75.9s in=7066 out=4951
+nontrain-0204 partial 36/40 69.6s in=7067 out=4685
+nontrain-0203 ok 71.2s in=7278 out=4660
+nontrain-0206 partial 38/40 67.0s in=8165 out=4486
+nontrain-0205 ok 81.1s in=7570 out=5334
+nontrain-0208 ok 71.0s in=7595 out=4756
+nontrain-0207 ok 72.4s in=7655 out=5024
+nontrain-0210 ok 68.3s in=7987 out=4405
+nontrain-0209 ok 86.5s in=7170 out=5549
+nontrain-0211 ok 72.8s in=7831 out=4721
+nontrain-0212 ok 76.0s in=7723 out=4602
+nontrain-0213 partial 39/40 78.0s in=7307 out=5182
+nontrain-0214 ok 91.0s in=7928 out=5517
+nontrain-0215 ok 70.7s in=7436 out=4612
+nontrain-0216 ok 79.4s in=7290 out=5325
+nontrain-0217 ok 73.8s in=7593 out=4840
+nontrain-0218 ok 80.9s in=7502 out=5412
+nontrain-0220 ok 68.8s in=7797 out=4728
+nontrain-0219 ok 83.0s in=6991 out=5443
+nontrain-0221 ok 72.8s in=7023 out=4929
+nontrain-0222 ok 78.1s in=7361 out=5149
+nontrain-0223 ok 77.7s in=7345 out=5065
+nontrain-0224 ok 84.2s in=7312 out=5230
+nontrain-0225 ok 73.1s in=7088 out=4786
+nontrain-0226 ok 75.7s in=7188 out=5037
+nontrain-0227 ok 77.3s in=7401 out=5250
+nontrain-0228 ok 75.7s in=7291 out=4801
+nontrain-0229 ok 67.5s in=7555 out=4329
+nontrain-0230 partial 37/40 97.0s in=7173 out=4738
+nontrain-0231 ok 80.8s in=7538 out=5026
+nontrain-0233 ok 85.7s in=7782 out=5275
+nontrain-0232 ok 98.6s in=7836 out=4800
+nontrain-0234 ok 79.6s in=7489 out=4404
+nontrain-0235 ok 95.5s in=7358 out=5270
+nontrain-0237 ok 86.5s in=7462 out=4825
+nontrain-0236 ok 103.6s in=7651 out=5356
+nontrain-0238 ok 96.3s in=7196 out=4834
+nontrain-0239 partial 32/40 80.6s in=7325 out=4047
+nontrain-0240 ok 79.1s in=7589 out=4576
+nontrain-0241 ok 113.3s in=7478 out=5130
+nontrain-0242 ok 92.8s in=7227 out=5842
+nontrain-0243 ok 97.5s in=7318 out=5459
+nontrain-0244 ok 87.0s in=7430 out=5132
+nontrain-0245 ok 100.6s in=7410 out=5320
+nontrain-0248 ok 81.8s in=7804 out=4760
+nontrain-0246 ok 103.1s in=7767 out=5130
+nontrain-0247 partial 38/40 95.8s in=7759 out=5073
+nontrain-0249 ok 82.6s in=7498 out=4984
+done: 250 calls, 1878055 input + 1208974 output tokens, ~$1.007; calls used 304/1000
+4 batches, 0 done, 4 to do; calls used 304/1000, allowed now 30
+nontrain-r1-0003 ok 81.3s in=6487 out=4820
+nontrain-r1-0002 ok 83.9s in=7374 out=5014
+nontrain-r1-0001 ok 87.2s in=7492 out=4719
+nontrain-r1-0000 ok 88.4s in=7156 out=5208
+done: 4 calls, 28509 input + 19761 output tokens, ~$0.016; calls used 308/1000
