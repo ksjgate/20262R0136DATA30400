@@ -60,8 +60,8 @@ Copy the competition data into the repository root:
 
 ```bash
 bash run.sh scores    # ~10 min: final ranking from the saved cross-encoder scores
-bash run.sh infer     # inference with the released checkpoints (~TBD h on one RTX 5070 Ti)
-bash run.sh train     # everything from scratch (~TBD days on one GPU)
+bash run.sh infer     # inference with the released checkpoints (roughly 40 h on one RTX 5070 Ti, mostly cross-encoder scoring of ~2M test pairs)
+bash run.sh train     # everything from scratch (roughly 3 days on one GPU: ~25 h of training plus the scoring above)
 ```
 
 Each mode writes `submission.csv` in the repository root.
