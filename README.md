@@ -83,7 +83,9 @@ model; each zip contains the model's repository path, so unzipping it in the rep
 bash run.sh download   # gdown the folder into checkpoint_zips/ and unpack every zip into the repository root
 ```
 
-(`bash run.sh infer` runs this step itself when the checkpoints are missing.) Each zip also holds the training logs
+(`bash run.sh infer` runs this step itself when the checkpoints are missing.) If `gdown` fails (for example, a
+Google Drive download quota), download the 12 zips by hand from the folder above into `checkpoint_zips/` and run
+`bash run.sh download` again; it unpacks every zip found there. Each zip also holds the training logs
 (`train.log`, `train_log.jsonl`, `history.json`). The paths after unpacking:
 
 | path (zip) | model |
@@ -112,9 +114,9 @@ the same command after a stop continues from there.
 
 | stage | validation R@10 | Kaggle public |
 |---|---|---|
-| BM25 | 0.583 | |
-| LTR bi-encoder | 0.466 | |
-| contriever-msmarco + synthetic pairs | 0.684 | |
-| RRF of the three (top-100 recall 0.946) | 0.716 | |
+| BM25 | 0.583 | 0.59008 |
+| LTR bi-encoder | 0.466 | 0.53560 |
+| contriever-msmarco + synthetic pairs | 0.684 | 0.69050 |
+| RRF of the three (top-100 recall 0.946) | 0.716 | 0.73421 |
 | MLP on DeBERTa cross-encoder scores + Sinkhorn | 0.855 (test-like proxy) | 0.89344 |
-| **average of 3 MLPs + Sinkhorn (final)** | 0.857 (test-like proxy, best single MLP) | **0.89384** |
+| **average of 3 MLPs + Sinkhorn (final)** | 0.855 (test-like proxy) | **0.89384** |

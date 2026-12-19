@@ -84,7 +84,8 @@ final_ranking() {
 
 download() {
   # each zip holds <repo path>/checkpoint (+ training logs), e.g. final_model/runs/ce_deberta/checkpoint
-  python -m gdown --folder "$CKPT_URL" -O "$ROOT/checkpoint_zips"
+  python -m gdown --folder "$CKPT_URL" -O "$ROOT/checkpoint_zips" || echo "gdown failed (e.g. Drive quota):" \
+    "download the 12 zips manually from $CKPT_URL into checkpoint_zips/ and rerun: bash run.sh download"
   python - "$ROOT" <<'PY'
 import sys, zipfile
 from pathlib import Path
