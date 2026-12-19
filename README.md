@@ -64,7 +64,9 @@ bash run.sh infer     # inference with the released checkpoints (roughly 40 h on
 bash run.sh train     # everything from scratch (roughly 3 days on one GPU: ~25 h of training plus the scoring above)
 ```
 
-Each mode writes `submission.csv` in the repository root.
+Each mode writes `submission.csv` in the repository root. The file we submitted to Kaggle (public R@10 0.89384) is
+`final_model/submission_kaggle_final.csv`; `bash run.sh scores` reproduces it byte for byte
+(`cmp submission.csv final_model/submission_kaggle_final.csv`).
 
 - **scores** uses `final_model/scores/ce_*_rrf3ctrsyn_k100.npz`, the cross-encoder scores of the 100 candidates of
   every validation and test query (committed to this repository), and runs the MLP rankers and Sinkhorn step.
